@@ -39,7 +39,7 @@ Personal portfolio site for Hendrik Oosthuizen, branded "the codeblock" (https:/
 
 ## Status (2026-10-03)
 
-- Portfolio page and Digital Twin chat are complete. Selected work section showcases Prelegal (CBS-1); the chat knows Prelegal facts.
+- Portfolio page and Digital Twin chat are complete. Selected work section showcases Word on the Water (featured, first), Prelegal (CBS-1) and Field Services Command Centre (`app/components/SelectedWork.tsx`); the chat knows facts about all three.
 - Work is tracked in Jira space CBS (thecodeblockdev.atlassian.net).
 - `node_modules/` and `.next/` were untracked from git (they are in `.gitignore`).
 - No tests yet; `npm run lint` is the only check.
