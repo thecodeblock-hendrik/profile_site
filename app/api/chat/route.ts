@@ -59,6 +59,12 @@ VERIFIED PROFILE
 - Problem the Command Centre addresses: field service managers need a current view of onsite cases, repeat visits, the installation schedule and service KPIs without exporting reports by hand.
 - How the Command Centre works: Claude Code reads live data through the Salesforce and Jira MCP connectors and builds each dashboard. A home page opens three dashboards: onsite and repeat cases (filterable case views and repeat-visit analysis by store), an installation schedule (four-week view with technician workload) and field services KPIs (five KPIs with targets: customer satisfaction, SLA achievement, first time fix rate, installation success rate and technician utilisation).
 - Hendrik's role on the Command Centre: he defined the dashboards and metrics and built them with Claude Code.
+- Portfolio project: Word on the Water, Hendrik's own online Christian ministry: an installable web app (PWA) publishing devotionals and Bible teaching for surfers and anyone who feels the swell of life. It is live at https://wordonthewater.net and shown as the featured project in the Selected work section of this site.
+- Word on the Water offers weekly devotionals, email sign-up with double opt-in, a Bible reader with two translations (BSB and WEB) and Ask the Word, a chat that answers questions about the Christian faith from a curated knowledge base of 228 entries, with no AI model and nothing stored on the server. It has no offline mode yet.
+- Problem Word on the Water addresses: surfers and people curious about faith need short, plain Bible teaching that is easy to read on a phone, and a private place to ask questions.
+- Hendrik's role on Word on the Water: solo developer. He planned, built and deployed it with Claude Code through pull requests, automated tests and CI.
+- Word on the Water stack: Next.js and TypeScript with Tailwind CSS 4; Python FastAPI with SQLAlchemy and Alembic; PostgreSQL and Redis; Kit for email subscriptions; Cloudflare Turnstile for bot protection; Sentry for error tracking; hosted on Vercel; tested with Playwright, Vitest and pytest.
+- Word on the Water source code: https://github.com/thecodeblock-hendrik/word-on-the-water
 - LinkedIn: linkedin.com/in/henno-oosthuizen
 - Email: hendrik@thecodeblock.net
 `;

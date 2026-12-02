@@ -2,6 +2,11 @@
 
 import Image from "next/image";
 import { useEffect, useState } from "react";
+import wotwHero from "../images/word-on-the-water/hero.png";
+import wotwLanding from "../images/word-on-the-water/landing.png";
+import wotwDevotional from "../images/word-on-the-water/devotional.png";
+import wotwBible from "../images/word-on-the-water/bible.png";
+import wotwChat from "../images/word-on-the-water/chat.png";
 import prelegalDraft from "../images/prelegal/draft-1920.png";
 import prelegalLogin from "../images/prelegal/login-1366.png";
 import prelegalDelete from "../images/prelegal/documents-delete-dialog-1366.png";
@@ -23,9 +28,48 @@ const ArrowDown = () => (
 
 const projects = [
   {
+    slug: "word-on-the-water",
+    name: "Word on the Water",
+    tag: "Featured project · Faith and surfing PWA",
+    pitch: "Word on the Water is an installable web app with weekly devotionals, a Bible reader and a question-and-answer chat for surfers and anyone who feels the swell of life.",
+    facts: [
+      {
+        label: "Context",
+        text: "My own project: an online Christian ministry, live at wordonthewater.net.",
+      },
+      {
+        label: "Problem",
+        text: "Surfers and people curious about faith need short, plain Bible teaching that is easy to read on a phone, and a private place to ask questions.",
+      },
+      {
+        label: "Solution",
+        text: "A mobile-first PWA with weekly devotionals, email sign-up with double opt-in, a Bible reader and Ask the Word, a chat that answers from a curated knowledge base rather than an AI model.",
+      },
+      {
+        label: "Role",
+        text: "Solo developer. I planned, built and deployed it with Claude Code through pull requests, automated tests and CI.",
+      },
+    ],
+    highlights: [
+      { value: "228", label: "Chat answers" },
+      { value: "2", label: "Bible translations" },
+      { value: "PWA", label: "Installable" },
+    ],
+    live: "https://wordonthewater.net/",
+    repo: "https://github.com/thecodeblock-hendrik/word-on-the-water",
+    stack: ["Next.js", "TypeScript", "Tailwind CSS 4", "FastAPI", "Python", "SQLAlchemy", "PostgreSQL", "Redis", "Kit", "Cloudflare Turnstile", "Vercel", "Sentry", "Playwright", "Vitest", "pytest"],
+    hero: { src: wotwHero, alt: "Word on the Water on three phones: a devotional, the home page and the Ask the Word chat" },
+    gallery: [
+      { src: wotwLanding, alt: "Word on the Water home page on a phone", kind: "mobile" },
+      { src: wotwDevotional, alt: "Word on the Water devotional on a phone", kind: "mobile" },
+      { src: wotwBible, alt: "Word on the Water Bible reader on a phone", kind: "mobile" },
+      { src: wotwChat, alt: "Ask the Word chat answering a question on a phone", kind: "mobile" },
+    ],
+  },
+  {
     slug: "prelegal",
     name: "Prelegal",
-    tag: "Featured project · AI legal drafting",
+    tag: "Project · AI legal drafting",
     pitch: "Prelegal turns a short AI chat into a ready-to-sign legal agreement. Describe what you need, and it picks the right Common Paper template, asks for the details and gives you a PDF.",
     facts: [
       {
@@ -159,6 +203,12 @@ export default function SelectedWork() {
           <div className="skills-row">
             {project.stack.map((tech) => <span key={tech}>{tech}</span>)}
           </div>
+          {project.live && (
+            <>
+              <a className="project-link" href={project.live} target="_blank" rel="noreferrer">Visit {new URL(project.live).hostname} <ArrowUpRight /></a>
+              <br />
+            </>
+          )}
           {"repo" in project && (
             <a className="project-link" href={project.repo} target="_blank" rel="noreferrer">View code on GitHub <ArrowUpRight /></a>
           )}
