@@ -2,7 +2,7 @@
 
 ## Next.js agent rules (from AGENTS.md)
 
-This is NOT the Next.js you know. This version (16.3.x) has breaking changes — APIs, conventions, and file structure may all differ from training data. Read the relevant guide in `node_modules/next/dist/docs/` before writing any code. Heed deprecation notices.
+This is NOT the Next.js you know. This version (16.5.x) has breaking changes — APIs, conventions, and file structure may all differ from training data. Read the relevant guide in `node_modules/next/dist/docs/` before writing any code. Heed deprecation notices.
 
 `AGENTS.md` is written and re-added by `next dev` (see `node_modules/next/dist/server/lib/generate-agent-files.js`). Leave it in place; removing it only re-creates the uncommitted change.
 
