@@ -25,6 +25,7 @@ const securityHeaders = [
 
 const nextConfig: NextConfig = {
   poweredByHeader: false,
+  experimental: { agentUpgrade: "security" },
   images: {
     remotePatterns: [],
     localPatterns: [{ pathname: "/_next/static/media/**" }],
